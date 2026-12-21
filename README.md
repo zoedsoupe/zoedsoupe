@@ -72,8 +72,16 @@ i mean... i'm not really a fan of social networks anymore, i think we're going i
 ## sponsors
 
 <p align="center">
+  <a href="https://www.coderabbit.ai/?utm_source=oss&utm_medium=github&utm_campaign=zoedsoupe">
+    <img src="https://avatars.githubusercontent.com/u/132028505?s=200&v=4" alt="CodeRabbit" width="80" height="80" />
+    <br />
+    <sub><b>CodeRabbit</b></sub>
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/sponsors/zoedsoupe">
-    <img src="./sponsorkit/sponsors.svg" alt="Sponsors" />
+    <img src="./sponsorkit/sponsors.community.svg" alt="Sponsors" />
   </a>
 </p>
 
