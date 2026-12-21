@@ -49,6 +49,21 @@ export default defineConfig({
       return 'https://atuin.sh'
     return ''
   },
+  onSponsorsReady: (sponsors) => {
+    const escapeXmlAmp = (url?: string) =>
+      url?.replace(
+        /&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[\da-fA-F]+;)/g,
+        '&amp;',
+      )
+
+    for (const item of sponsors) {
+      if (item.sponsor.linkUrl?.includes('&'))
+        item.sponsor.linkUrl = escapeXmlAmp(item.sponsor.linkUrl)
+      if (item.sponsor.websiteUrl?.includes('&'))
+        item.sponsor.websiteUrl = escapeXmlAmp(item.sponsor.websiteUrl)
+    }
+    return sponsors
+  },
   tiers,
   renders: [
     {

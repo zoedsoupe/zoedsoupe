@@ -15,7 +15,7 @@ text {
   font-size: 20px;
 }
 </style>
-<text x="400" y="40" text-anchor="middle" class="sponsorkit-tier-title">Bronze Sponsors</text><a href="https://www.coderabbit.ai" class="sponsorkit-link" target="_blank" id="coderabbitai">
+<text x="400" y="40" text-anchor="middle" class="sponsorkit-tier-title">Bronze Sponsors</text><a href="https://www.coderabbit.ai/?utm_source=oss&amp;utm_medium=github&amp;utm_campaign=zoedsoupe" class="sponsorkit-link" target="_blank" id="coderabbitai">
   <text x="400" y="153" text-anchor="middle" class="sponsorkit-name" fill="currentColor">CodeRabbit</text>
   
   <clipPath id="c0">
