@@ -69,6 +69,16 @@ i mean... i'm not really a fan of social networks anymore, i think we're going i
 
 ---
 
+## sponsors
+
+<p align="center">
+  <a href="https://github.com/sponsors/zoedsoupe">
+    <img src="./sponsorkit/sponsors.svg" alt="Sponsors" />
+  </a>
+</p>
+
+---
+
 <div align="center">
   <img src="./assets/nyx-mascot.png" height="44px" />
   <br>

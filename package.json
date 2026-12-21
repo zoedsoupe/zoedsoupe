@@ -1,0 +1,11 @@
+{
+  "name": "zoedsoupe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sponsors": "sponsorkit"
+  },
+  "devDependencies": {
+    "sponsorkit": "^19.0.0"
+  }
+}
